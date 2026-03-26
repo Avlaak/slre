@@ -1,0 +1,62 @@
+{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "mingw-gcc-base",
+      "hidden": true,
+      "generator": "MinGW Makefiles",
+      "binaryDir": "${sourceDir}/build/${presetName}",
+      "cacheVariables": {
+        "BUILD_TESTING": "ON",
+        "CMAKE_C_COMPILER": "gcc",
+        "CMAKE_EXPORT_COMPILE_COMMANDS": "ON"
+      }
+    },
+    {
+      "name": "mingw-gcc-debug",
+      "displayName": "MinGW GCC Debug",
+      "description": "Configure with GCC and MinGW Makefiles in Debug mode.",
+      "inherits": "mingw-gcc-base",
+      "binaryDir": "${sourceDir}/build/debug",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Debug"
+      }
+    },
+    {
+      "name": "mingw-gcc-release",
+      "displayName": "MinGW GCC Release",
+      "description": "Configure with GCC and MinGW Makefiles in Release mode.",
+      "inherits": "mingw-gcc-base",
+      "binaryDir": "${sourceDir}/build/release",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "Release"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "mingw-gcc-debug",
+      "configurePreset": "mingw-gcc-debug"
+    },
+    {
+      "name": "mingw-gcc-release",
+      "configurePreset": "mingw-gcc-release"
+    }
+  ],
+  "testPresets": [
+    {
+      "name": "mingw-gcc-debug",
+      "configurePreset": "mingw-gcc-debug",
+      "output": {
+        "outputOnFailure": true
+      }
+    },
+    {
+      "name": "mingw-gcc-release",
+      "configurePreset": "mingw-gcc-release",
+      "output": {
+        "outputOnFailure": true
+      }
+    }
+  ]
+}
