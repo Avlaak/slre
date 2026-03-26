@@ -1,6 +1,5 @@
----
-title: "Find all URLs in a string"
----
+Find all URLs in a string
+=========================
 
 ```c
 static const char *str =
@@ -20,7 +19,9 @@ while (j < str_len &&
 
 Output:
 
-```
+```text
 Found URL: [HTTPS://FOO.COM/x?b#c=tab1]
 Found URL: [http://cesanta.com]
 ```
+
+Back to: [examples.md](examples.md)

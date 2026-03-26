@@ -1,6 +1,5 @@
----
-title: "Overview"
----
+Overview
+========
 
 SLRE is an ISO C library that implements a subset of Perl regular
 expression syntax. The main features of SLRE are:
@@ -18,3 +17,4 @@ files, user input, etc, when libraries like [PCRE](http://pcre.org) are too
 heavyweight for the given task. Developers of embedded systems would benefit
 most.
 
+See also: [syntax.md](syntax.md), [api.md](api.md), [examples.md](examples.md)

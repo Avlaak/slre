@@ -1,8 +1,7 @@
----
-title: "Syntax"
----
+Syntax
+======
 
-```
+```text
 ^       Match beginning of a buffer
 $       Match end of a buffer
 ()      Grouping and substring capturing
@@ -28,3 +27,5 @@ x|y     Match x or y (alternation operator)
 ```
 
 Under development: Unicode support.
+
+See also: [api.md](api.md), [examples.md](examples.md)

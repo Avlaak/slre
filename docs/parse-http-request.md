@@ -1,6 +1,5 @@
----
-title: "Parsing HTTP request line"
----
+Parsing HTTP request line
+=========================
 
 ```c
 const char *request = " GET /index.html HTTP/1.0\r\n\r\n";
@@ -15,3 +14,5 @@ if (slre_match("^\\s*(\\S+)\\s+(\\S+)\\s+HTTP/(\\d)\\.(\\d)",
   printf("Error parsing [%s]\n", request);
 }
 ```
+
+Back to: [examples.md](examples.md)

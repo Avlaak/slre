@@ -1,6 +1,5 @@
----
-title: "API"
----
+API
+===
 
 ```c
 int slre_match(const char *regexp, const char *buf, int buf_len,
@@ -41,3 +40,5 @@ is no match. Negative return codes are as follows:
 Valid flags are:
 
 - `SLRE_IGNORE_CASE`: do case-insensitive match
+
+See also: [syntax.md](syntax.md), [examples.md](examples.md)
